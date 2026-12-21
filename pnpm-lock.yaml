@@ -27,8 +27,8 @@ importers:
         specifier: 8.5.5
         version: 8.5.5(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(typescript@7.1.2)
       animejs:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^5.0.0
+        version: 5.1.0
       dayjs:
         specifier: ^1.11.21
         version: 1.11.23
@@ -1138,8 +1138,8 @@ packages:
     resolution: {integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==}
     engines: {node: '>= 8.0.0'}
 
-  animejs@4.5.0:
-    resolution: {integrity: sha512-NQimYX+lz8WaXonGS9zVVoviCIAjONeJayxacUditaivYLqyXgGjFKjuyl0aUUhFKm5MriX9ty1TGovNzoJQWA==}
+  animejs@5.1.0:
+    resolution: {integrity: sha512-T/4rpAwK5rkdZ5qtmMThPm5nW1pkFvPRWN2iU3Inqp4LfJSwGdLCx+keG13hAxbiar9I6EdcIBe7lP5DdzrOsg==}
     peerDependencies:
       '@types/three': '>=0.150.0'
       three: '>=0.150.0'
@@ -2903,7 +2903,7 @@ snapshots:
     dependencies:
       humanize-ms: 1.2.1
 
-  animejs@4.5.0: {}
+  animejs@5.1.0: {}
 
   asynckit@0.4.0: {}
 
