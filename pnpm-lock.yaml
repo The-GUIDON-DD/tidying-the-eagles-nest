@@ -55,7 +55,7 @@ importers:
         version: 4.0.6(react@19.2.7)
       remeda:
         specifier: ^2.39.0
-        version: 2.39.0
+        version: 2.62.4
       use-sound:
         specifier: ^5.0.0
         version: 5.0.0(react@19.2.7)
@@ -1712,8 +1712,8 @@ packages:
     resolution: {integrity: sha512-9u/XQ1pvrQtYyMpZe7DXKv2p5CNvyVwzUB6uhLAnQwHMSgKMBR62lc7AHljaeteeHXn11XTAaLLUVZYVZyuRBQ==}
     engines: {node: '>= 20.19.0'}
 
-  remeda@2.39.0:
-    resolution: {integrity: sha512-3Ki8dU1o3OVu4dwIQ2Pj+yiuP7OnEbmWAGmJ3yDRqopily5jsj8NWzPvbS89H85d6UdONKEcUnrfuHY6jN9vyw==}
+  remeda@2.62.4:
+    resolution: {integrity: sha512-u0uEqb84MKrAEl8oiL98KI0BHT/6h64XlEFv2lg7FBHHMmsWp7FRhPeZo94fzP5UW9dmBgF+067KSwfRczOdoA==}
     engines: {node: '>=18.0.0'}
 
   rolldown@1.1.5:
@@ -3341,7 +3341,7 @@ snapshots:
 
   readdirp@5.0.0: {}
 
-  remeda@2.39.0: {}
+  remeda@2.62.4: {}
 
   rolldown@1.1.5:
     dependencies:
