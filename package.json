@@ -31,7 +31,7 @@
     "use-sound": "^5.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@cloudflare/vite-plugin": "^2.2.0",
     "@react-router/dev": "8.5.5",
     "@tailwindcss/vite": "^4.2.2",
